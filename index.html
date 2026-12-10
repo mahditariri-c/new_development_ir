@@ -4,48 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- ================= تگ‌های سئو (SEO) ================= -->
     <title>تیم توسعه نو (TN Developers) | توسعه وب، اپلیکیشن و هوش مصنوعی</title>
-    <meta name="description" content="تیم توسعه نو، متخصص در طراحی و توسعه وب‌سایت، اپلیکیشن‌های اندروید، هوش مصنوعی، امنیت و مهندسی معکوس. ایده‌های خود را به واقعیت تبدیل کنید.">
-    <meta name="keywords" content="توسعه وب, طراحی سایت, توسعه اندروید, اپلیکیشن, هوش مصنوعی, امنیت سایبری, مهندسی معکوس, تیم توسعه نو, TN Developers">
-    <meta name="author" content="TN Developers">
+    <meta name="description" content="تیم توسعه نو، متخصص در طراحی و توسعه وب‌سایت، اپلیکیشن‌های اندروید، هوش مصنوعی، امنیت و مهندسی معکوس.">
     
-    <!-- اوپن گراف (برای نمایش زیبا در شبکه‌های اجتماعی) -->
-    <meta property="og:title" content="تیم توسعه نو | TN Developers">
-    <meta property="og:description" content="توسعه انواع پروژه‌های اندروید، وب، ویندوز، هوش مصنوعی و امنیت.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://mahditariri-c.github.io/new_development_ir/">
-    
-    <!-- فاویکون (آیکون تب مرورگر) -->
-    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1005/1005141.png">
-
-    <!-- اتصال به فایل استایل -->
+    <!-- فاویکون (لوگوی شما) -->
+    <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- ================= هدر ================= -->
+    <!-- هدر -->
     <header>
-        <div class="logo"><i class="fa-solid fa-code"></i> TN Developers</div>
-        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        <!-- بخش لوگو و دکمه منو -->
+        <div class="header-right">
+            <div class="logo">
+                <img src="logo.png" alt="TN Logo" style="height: 35px; width: auto; border-radius: 5px;">
+                TN Developers
+            </div>
+            <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        </div>
+        
+        <!-- منوی ناوبری -->
         <nav>
             <ul>
                 <li><a href="#home">خانه</a></li>
                 <li><a href="#services">خدمات</a></li>
                 <li><a href="#portfolio">نمونه‌کارها</a></li>
+                <li><a href="#testimonials">نظرات</a></li>
+                <li><a href="#faq">سوالات</a></li>
                 <li><a href="#contact">ارتباط با ما</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- ================= بخش هیرو (خانه) ================= -->
+    <!-- بخش هیرو -->
     <section class="hero" id="home">
         <h1>تیم توسعه نو</h1>
         <p>ما ایده‌های شما را به واقعیت‌های دیجیتال تبدیل می‌کنیم. توسعه وب، اپلیکیشن، هوش مصنوعی و امنیت سایبری.</p>
         <a href="#services" class="btn btn-primary">مشاهده خدمات ما</a>
     </section>
 
-    <!-- ================= بخش خدمات ================= -->
+    <!-- بخش خدمات -->
     <section class="section-padding reveal" id="services">
         <h2 class="section-title">خدمات تخصصی ما</h2>
         <div class="services-grid">
@@ -67,50 +66,103 @@
             <div class="service-card">
                 <i class="fa-solid fa-shield-halved"></i>
                 <h3>امنیت و مهندسی معکوس</h3>
-                <p>ارائه خدمات تخصصی امنیتی، تست نفوذ و تحلیل نرم‌افزار برای حفاظت از دارایی‌های دیجیتال شما.</p>
+                <p>ارائه خدمات تخصصی امنیتی، تست نفوذ و تحلیل نرم‌افزار.</p>
             </div>
             <div class="service-card">
                 <i class="fa-brands fa-windows"></i>
                 <h3>توسعه ویندوز</h3>
-                <p>طراحی نرم‌افزارهای کاربردی و سیستم‌های اداری تحت ویندوز با رابط کاربری ساده و کارآمد.</p>
+                <p>طراحی نرم‌افزارهای کاربردی و سیستم‌های اداری تحت ویندوز.</p>
             </div>
             <div class="service-card">
                 <i class="fa-solid fa-laptop-code"></i>
                 <h3>پروژه‌های سفارشی</h3>
-                <p>مشاوره و ساخت انواع پروژه‌های فناوری اطلاعات (IT) متناسب با نیاز دقیق شما.</p>
+                <p>مشاوره و ساخت انواع پروژه‌های فناوری اطلاعات (IT).</p>
             </div>
         </div>
     </section>
 
-    <!-- ================= بخش نمونه‌کارها ================= -->
+    <!-- بخش نمونه‌کارها -->
     <section class="section-padding reveal" id="portfolio">
         <h2 class="section-title">نمونه‌کارهای ما</h2>
         <div class="portfolio-grid">
             <div class="portfolio-item">
                 <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="پروژه اپلیکیشن">
-                <div class="portfolio-overlay">
-                    <h3>اپلیکیشن فروشگاهی</h3>
-                    <p>توسعه اندروید</p>
-                </div>
+                <div class="portfolio-overlay"><h3>اپلیکیشن فروشگاهی</h3><p>توسعه اندروید</p></div>
             </div>
             <div class="portfolio-item">
                 <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="پروژه وب">
-                <div class="portfolio-overlay">
-                    <h3>داشبورد مدیریت</h3>
-                    <p>توسعه وب</p>
-                </div>
+                <div class="portfolio-overlay"><h3>داشبورد مدیریت</h3><p>توسعه وب</p></div>
             </div>
             <div class="portfolio-item">
                 <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=800" alt="پروژه هوش مصنوعی">
-                <div class="portfolio-overlay">
-                    <h3>سیستم تحلیل داده</h3>
-                    <p>هوش مصنوعی</p>
-                </div>
+                <div class="portfolio-overlay"><h3>سیستم تحلیل داده</h3><p>هوش مصنوعی</p></div>
             </div>
         </div>
     </section>
 
-    <!-- ================= بخش ارتباط با ما ================= -->
+    <!-- ================= بخش نظرات مشتریان (خالی و واقعی) ================= -->
+    <section class="section-padding reveal" id="testimonials">
+        <h2 class="section-title">نظرات مشتریان ما</h2>
+        
+        <div class="testimonials-grid" id="testimonialsGrid">
+            <!-- پیام خالی بودن بخش نظرات -->
+            <div class="testimonial-card" id="emptyReviewMessage" style="text-align: center; padding: 50px 20px;">
+                <i class="fa-solid fa-comment-slash quote-icon" style="position: static; font-size: 3rem; margin-bottom: 20px; display: inline-block;"></i>
+                <p class="testimonial-text" style="margin-bottom: 0;">هنوز نظری ثبت نشده است. با ثبت پروژه خود، اولین نظر را به ما هدیه دهید!</p>
+            </div>
+        </div>
+        
+        <!-- دکمه ثبت نظر جدید -->
+        <div style="text-align: center; margin-top: 40px;">
+            <button class="btn btn-primary" id="openReviewModal"><i class="fa-solid fa-plus"></i> ثبت نظر جدید</button>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 10px;">(نظرات پس از بررسی و تایید مدیریت نمایش داده می‌شوند)</p>
+        </div>
+    </section>
+
+    <!-- ================= مدال (پاپ‌آپ) ثبت نظر ================= -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeReviewModal">&times;</span>
+            <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">ثبت نظر جدید</h3>
+            <form id="reviewForm">
+                <input type="hidden" name="access_key" value="ea8247af-82c9-4f69-aac9-26666615622b">
+                <input type="hidden" name="subject" value="نظر جدید در سایت TN Developers">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="نام و نام خانوادگی" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="job" placeholder="شغل یا عنوان شما (مثلاً: مدیر فروشگاه)" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" rows="4" placeholder="متن نظر شما..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitReviewBtn" style="width: 100%;">ارسال نظر برای تایید</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- بخش سوالات متداول -->
+    <section class="section-padding reveal" id="faq">
+        <h2 class="section-title">سوالات متداول</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">هزینه طراحی وب‌سایت چقدر است؟ <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer"><p>هزینه بستگی به نوع پروژه، امکانات و پیچیدگی‌های فنی دارد. برای دریافت قیمت دقیق، لطفاً از طریق فرم تماس با ما در ارتباط باشید.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">مدت زمان انجام پروژه چقدر است؟ <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer"><p>بسته به نوع پروژه متفاوت است. یک وب‌سایت ساده ممکن است ۱ تا ۲ هفته زمان ببرد، در حالی که یک اپلیکیشن پیچیده چند ماه زمان نیاز دارد.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">آیا پشتیبانی بعد از تحویل پروژه وجود دارد؟ <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer"><p>بله، ما تمامی پروژه‌های خود را با یک دوره پشتیبانی رایگان تحویل می‌دهیم تا از عملکرد صحیح سیستم مطمئن شویم.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ارتباط با ما -->
     <section class="section-padding reveal" id="contact">
         <h2 class="section-title">ارتباط با ما</h2>
         <div class="contact-container">
@@ -119,43 +171,35 @@
                 <p style="margin-bottom: 15px;"><i class="fa-brands fa-telegram" style="color: var(--primary); margin-left: 10px;"></i> تلگرام کانال: @new_development_ir</p>
                 <p style="margin-bottom: 15px;"><i class="fa-solid fa-user-tie" style="color: var(--primary); margin-left: 10px;"></i> ادمین: @mahdi_tar</p>
                 <p style="margin-bottom: 15px;"><i class="fa-solid fa-envelope" style="color: var(--primary); margin-left: 10px;"></i> ایمیل: newdevelopmentir@gmail.com</p>
-                <p>برای سفارش پروژه یا مشاوره، می‌توانید از طریق فرم روبه‌رو پیام بفرستید یا با ما در تلگرام در ارتباط باشید.</p>
             </div>
             
-            <!-- فرم تماس واقعی با کلید شما -->
             <form class="contact-form" id="contactForm">
                 <input type="hidden" name="access_key" value="ea8247af-82c9-4f69-aac9-26666615622b">
                 <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-
-                <div class="form-group">
-                    <input type="text" name="name" placeholder="نام و نام خانوادگی" required>
-                </div>
-                <div class="form-group">
-                    <input type="email" name="email" placeholder="ایمیل یا شماره تماس" required>
-                </div>
-                <div class="form-group">
-                    <textarea name="message" rows="5" placeholder="متن پیام شما..." required></textarea>
-                </div>
+                <div class="form-group"><input type="text" name="name" placeholder="نام و نام خانوادگی" required></div>
+                <div class="form-group"><input type="email" name="email" placeholder="ایمیل یا شماره تماس" required></div>
+                <div class="form-group"><textarea name="message" rows="5" placeholder="متن پیام شما..." required></textarea></div>
                 <button type="submit" class="btn btn-primary" id="submitBtn">ارسال پیام</button>
             </form>
         </div>
     </section>
 
-    <!-- ================= فوتر ================= -->
-    <footer style="text-align: center; padding: 30px; border-top: 1px solid var(--border-color); color: var(--text-muted); margin-top: 50px;">
-        &copy; 2024 TN Developers. تمامی حقوق محفوظ است.
+    <!-- فوتر -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="https://t.me/new_development_ir" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                <a href="https://instagram.com/new_development_ir" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/YOUR_PHONE_NUMBER" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://github.com/mahditariri-c" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <p>&copy; 2024 TN Developers. تمامی حقوق محفوظ است.</p>
+        </div>
     </footer>
 
-    <!-- دکمه بازگشت به بالا -->
     <button id="backToTop" title="بازگشت به بالا"><i class="fa-solid fa-arrow-up"></i></button>
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMessage"></span></div>
 
-    <!-- کانتینر نوتیفیکیشن (پاپ‌آپ زیبا) -->
-    <div id="toast" class="toast">
-        <i class="fa-solid fa-circle-check"></i>
-        <span id="toastMessage">پیام شما با موفقیت ارسال شد!</span>
-    </div>
-
-    <!-- اتصال به فایل جاوا اسکریپت -->
     <script src="script.js"></script>
 </body>
 </html>
