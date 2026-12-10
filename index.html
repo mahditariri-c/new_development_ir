@@ -3,7 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TN Developers | تیم توسعه نو</title>
+    
+    <!-- ================= تگ‌های سئو (SEO) ================= -->
+    <title>تیم توسعه نو (TN Developers) | توسعه وب، اپلیکیشن و هوش مصنوعی</title>
+    <meta name="description" content="تیم توسعه نو، متخصص در طراحی و توسعه وب‌سایت، اپلیکیشن‌های اندروید، هوش مصنوعی، امنیت و مهندسی معکوس. ایده‌های خود را به واقعیت تبدیل کنید.">
+    <meta name="keywords" content="توسعه وب, طراحی سایت, توسعه اندروید, اپلیکیشن, هوش مصنوعی, امنیت سایبری, مهندسی معکوس, تیم توسعه نو, TN Developers">
+    <meta name="author" content="TN Developers">
+    
+    <!-- اوپن گراف (برای نمایش زیبا در شبکه‌های اجتماعی) -->
+    <meta property="og:title" content="تیم توسعه نو | TN Developers">
+    <meta property="og:description" content="توسعه انواع پروژه‌های اندروید، وب، ویندوز، هوش مصنوعی و امنیت.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mahditariri-c.github.io/new_development_ir/">
+    
+    <!-- فاویکون (آیکون تب مرورگر) -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1005/1005141.png">
+
     <!-- اتصال به فایل استایل -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -67,11 +82,10 @@
         </div>
     </section>
 
-    <!-- بخش نمونه‌کارها (پورتفولیو) -->
+    <!-- بخش نمونه‌کارها -->
     <section class="section-padding reveal" id="portfolio">
         <h2 class="section-title">نمونه‌کارهای ما</h2>
         <div class="portfolio-grid">
-            <!-- نمونه کار ۱ -->
             <div class="portfolio-item">
                 <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="پروژه اپلیکیشن">
                 <div class="portfolio-overlay">
@@ -79,7 +93,6 @@
                     <p>توسعه اندروید</p>
                 </div>
             </div>
-            <!-- نمونه کار ۲ -->
             <div class="portfolio-item">
                 <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="پروژه وب">
                 <div class="portfolio-overlay">
@@ -87,7 +100,6 @@
                     <p>توسعه وب</p>
                 </div>
             </div>
-            <!-- نمونه کار ۳ -->
             <div class="portfolio-item">
                 <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=800" alt="پروژه هوش مصنوعی">
                 <div class="portfolio-overlay">
@@ -98,7 +110,7 @@
         </div>
     </section>
 
-    <!-- بخش ارتباط با ما (با فرم) -->
+    <!-- بخش ارتباط با ما -->
     <section class="section-padding reveal" id="contact">
         <h2 class="section-title">ارتباط با ما</h2>
         <div class="contact-container">
@@ -109,11 +121,24 @@
                 <p style="margin-bottom: 15px;"><i class="fa-solid fa-envelope" style="color: var(--primary); margin-left: 10px;"></i> ایمیل: newdevelopmentir@gmail.com</p>
                 <p>برای سفارش پروژه یا مشاوره، می‌توانید از طریق فرم روبه‌رو پیام بفرستید یا با ما در تلگرام در ارتباط باشید.</p>
             </div>
-            <form class="contact-form">
-                <div class="form-group"><input type="text" placeholder="نام و نام خانوادگی" required></div>
-                <div class="form-group"><input type="email" placeholder="ایمیل یا شماره تماس" required></div>
-                <div class="form-group"><textarea rows="5" placeholder="متن پیام شما..." required></textarea></div>
-                <button type="submit" class="btn btn-primary">ارسال پیام</button>
+            
+            <!-- ================= فرم تماس واقعی با کلید شما ================= -->
+            <form class="contact-form" id="contactForm">
+                <!-- فیلد مخفی برای Web3Forms (کلید شما اینجا قرار گرفت) -->
+                <input type="hidden" name="access_key" value="ea8247af-82c9-4f69-aac9-26666615622b">
+                <!-- جلوگیری از اسپم شدن -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="نام و نام خانوادگی" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="ایمیل یا شماره تماس" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" rows="5" placeholder="متن پیام شما..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitBtn">ارسال پیام</button>
             </form>
         </div>
     </section>
@@ -124,6 +149,12 @@
 
     <!-- دکمه بازگشت به بالا -->
     <button id="backToTop" title="بازگشت به بالا"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- کانتینر نوتیفیکیشن (پاپ‌آپ زیبا) -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMessage">پیام شما با موفقیت ارسال شد!</span>
+    </div>
 
     <!-- اتصال به فایل جاوا اسکریپت -->
     <script src="script.js"></script>
