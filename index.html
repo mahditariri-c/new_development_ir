@@ -7,7 +7,6 @@
     <title>تیم توسعه نو (TN Developers) | توسعه وب، اپلیکیشن و هوش مصنوعی</title>
     <meta name="description" content="تیم توسعه نو، متخصص در طراحی و توسعه وب‌سایت، اپلیکیشن‌های اندروید، هوش مصنوعی، امنیت و مهندسی معکوس.">
     
-    <!-- فاویکون (لوگوی شما) -->
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,16 +14,16 @@
 
     <!-- هدر -->
     <header>
-        <!-- بخش لوگو و دکمه منو -->
-        <div class="header-right">
-            <div class="logo">
-                <img src="logo.png" alt="TN Logo" style="height: 35px; width: auto; border-radius: 5px;">
-                TN Developers
-            </div>
-            <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        <!-- دکمه منو (در موبایل سمت راست قرار می‌گیرد) -->
+        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        
+        <!-- لوگو و متن -->
+        <div class="logo">
+            <img src="logo.png" alt="TN Logo" style="height: 35px; width: auto; border-radius: 5px;">
+            TN Developers
         </div>
         
-        <!-- منوی ناوبری -->
+        <!-- منوی ناوبری (در دسکتاپ سمت چپ قرار می‌گیرد) -->
         <nav>
             <ul>
                 <li><a href="#home">خانه</a></li>
@@ -100,26 +99,24 @@
         </div>
     </section>
 
-    <!-- ================= بخش نظرات مشتریان (خالی و واقعی) ================= -->
+    <!-- بخش نظرات مشتریان (خالی) -->
     <section class="section-padding reveal" id="testimonials">
         <h2 class="section-title">نظرات مشتریان ما</h2>
         
         <div class="testimonials-grid" id="testimonialsGrid">
-            <!-- پیام خالی بودن بخش نظرات -->
             <div class="testimonial-card" id="emptyReviewMessage" style="text-align: center; padding: 50px 20px;">
                 <i class="fa-solid fa-comment-slash quote-icon" style="position: static; font-size: 3rem; margin-bottom: 20px; display: inline-block;"></i>
                 <p class="testimonial-text" style="margin-bottom: 0;">هنوز نظری ثبت نشده است. با ثبت پروژه خود، اولین نظر را به ما هدیه دهید!</p>
             </div>
         </div>
         
-        <!-- دکمه ثبت نظر جدید -->
         <div style="text-align: center; margin-top: 40px;">
             <button class="btn btn-primary" id="openReviewModal"><i class="fa-solid fa-plus"></i> ثبت نظر جدید</button>
             <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 10px;">(نظرات پس از بررسی و تایید مدیریت نمایش داده می‌شوند)</p>
         </div>
     </section>
 
-    <!-- ================= مدال (پاپ‌آپ) ثبت نظر ================= -->
+    <!-- مدال (پاپ‌آپ) ثبت نظر -->
     <div id="reviewModal" class="modal">
         <div class="modal-content">
             <span class="close-modal" id="closeReviewModal">&times;</span>
@@ -133,7 +130,7 @@
                     <input type="text" name="name" placeholder="نام و نام خانوادگی" required>
                 </div>
                 <div class="form-group">
-                    <input type="text" name="job" placeholder="شغل یا عنوان شما (مثلاً: مدیر فروشگاه)" required>
+                    <input type="text" name="job" placeholder="شغل یا عنوان شما" required>
                 </div>
                 <div class="form-group">
                     <textarea name="message" rows="4" placeholder="متن نظر شما..." required></textarea>
