@@ -26,7 +26,7 @@ body {
     background-attachment: fixed;
 }
 
-/* ================= هدر و منو (اصلاح شده برای موبایل) ================= */
+/* ================= هدر و منو ================= */
 header {
     position: fixed;
     top: 0;
@@ -39,12 +39,6 @@ header {
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border-color);
     z-index: 1000;
-}
-
-.header-right {
-    display: flex;
-    align-items: center;
-    gap: 15px;
 }
 
 .logo {
@@ -74,14 +68,14 @@ nav a {
 nav a:hover { color: var(--primary); }
 
 .menu-toggle {
-    display: none; /* در دسکتاپ مخفی است */
+    display: none; 
     font-size: 1.8rem;
     cursor: pointer;
     color: var(--primary);
     padding: 5px;
 }
 
-/* ================= بخش هیرو (بالای صفحه) ================= */
+/* ================= بخش هیرو ================= */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -322,20 +316,35 @@ footer p { color: var(--text-muted); font-size: 0.9rem; }
 @media (max-width: 768px) {
     .hero h1 { font-size: 2.2rem; }
     
-    /* اصلاح هدر برای موبایل */
+    /* اصلاح چیدمان هدر در موبایل */
     header {
         padding: 10px 5%;
+        /* با این تنظیم، منو سمت راست و لوگو سمت چپ قرار می‌گیرد */
+        flex-direction: row; 
+        justify-content: space-between; 
     }
     
-    .menu-toggle {
-        display: block; /* نمایش دکمه سه خط */
+    /* در موبایل، لوگو و متن باید به سمت چپ بروند */
+    .logo {
+        margin-right: auto; /* لوگو را به سمت چپ هدایت می‌کند */
     }
 
+    /* نمایش دکمه سه خط */
+    .menu-toggle {
+        display: block; 
+        order: 1; /* مطمئن می‌شویم اولین المان در راست است */
+    }
+
+    /* تنظیم منوی کشویی */
+    nav {
+        order: 2;
+    }
+    
     nav ul {
         display: none;
         flex-direction: column;
         position: absolute;
-        top: 65px; /* فاصله از هدر */
+        top: 60px;
         right: 0;
         width: 100%;
         background: rgba(10, 14, 23, 0.98);
@@ -347,6 +356,6 @@ footer p { color: var(--text-muted); font-size: 0.9rem; }
     }
     
     nav ul.active {
-        display: flex; /* نمایش منو وقتی کلیک شد */
+        display: flex;
     }
 }
